@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" fill="none" role="img" aria-labelledby="descId">
         <title id="titleId">zhongshuyi's GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 17, Total Commits  (last year) : 335, Total PRs: 3, Total Issues: 1, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 15, Total Commits  (last year) : 335, Total PRs: 3, Total Issues: 1, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -64,7 +64,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 192.97334532916497;
+        stroke-dashoffset: 194.8970147687913;
       }
     }
   
@@ -93,7 +93,7 @@
           * { animation-duration: 0s !important; animation-delay: 0s !important; }
         
 .stagger { opacity: 1 !important; }
-.rank-circle { stroke-dashoffset: 192.97334532916497 !important; }</style>
+.rank-circle { stroke-dashoffset: 194.8970147687913 !important; }</style>
 
         
         <defs>
@@ -134,7 +134,7 @@
     </svg>
   
       <text class="stat  bold" x="25" y="12.5">Total Stars Earned:</text>
-      <text class="stat  bold" x="224.01" y="12.5" data-testid="stars">17</text>
+      <text class="stat  bold" x="224.01" y="12.5" data-testid="stars">15</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
